@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Заголовок экрана настроек -->
+    <string name="settings_title">Настройки</string>
+
+    <!-- Названия пунктов меню -->
+    <string name="language_setting">Язык</string>
+    <string name="theme_setting">Тема оформления</string>
+    <string name="font_size_setting">Размер шрифта</string>
+    <string name="notifications_setting">Уведомления</string>
+    <string name="auto_save_setting">Автосохранение</string>
+    <string name="vibration_setting">Вибрация</string>
+    <string name="reset_progress_setting">Сброс прогресса</string>
+    <string name="about_app_setting">О приложении</string>
+
+
+    <string-array name="languages">
+        <item>Русский</item>
+        <item>English</item>
+        <item>Español</item>
+        <item>Français</item>
+        <item>Deutsch</item>
+    </string-array>
+
+
+    <string-array name="themes">
+        <item>Светлая</item>
+        <item>Тёмная</item>
+        <item>Автоматическая</item>
+    </string-array>
+
+
+    <string-array name="font_sizes">
+        <item>Мелкий</item>
+        <item>Средний</item>
+        <item>Крупный</item>
+    </string-array>
+
+
+    <array name="font_size_values">
+        <item>14</item> <!-- Мелкий -->
+        <item>18</item> <!-- Средний -->
+        <item>22</item> <!-- Крупный -->
+    </array>
+
+
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+
+
+    <string name="reset_progress_title">Сброс прогресса</string>
+    <string name="reset_progress_message">Вы уверены, что хотите сбросить весь прогресс? Это действие нельзя отменить.</string>
+    <string name="reset_progress_confirm">Сбросить</string>
+    <string name="reset_progress_cancel">Отмена</string>
+
+    <string name="about_app_title">О приложении</string>
+    <string name="app_version">Версия приложения: 1.0.0</string>
+    <string name="app_copyright">© 2024 Ваше приложение. Все права защищены.</string>
+</resources>
